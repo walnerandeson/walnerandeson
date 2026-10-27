@@ -1,122 +1,90 @@
-# 🧑‍💻 Walner Anderson 🧑‍💻
+<h1 align="center">Olá, eu sou Walner Anderson! 👋</h1>
 
-**`Senior Software Developer`**
-
-Olá pessoal, bem-vindos ao meu GitHub! 😁
-
-Sou desenvolvedor de software, natural do Maranhão, e apaixonado por tecnologia, aprendizado contínuo e por transformar boas ideias em soluções reais.
-
-Minha trajetória na área foi construída com muita dedicação, curiosidade e vontade constante de evoluir. Já são mais de 10 anos de experiência em tecnologia, atuando em projetos, integrações e desenvolvimento de sistemas com foco em qualidade, eficiência e impacto real no dia a dia das pessoas.
-
-Atualmente, atuo como Senior Software Developer na Betha Sistemas, onde trabalho no desenvolvimento e evolução do projeto Esfinge — solução responsável pela integração e envio automatizado de dados de prestação de contas da gestão pública para os órgãos fiscalizadores (como o TCE). Também atuo na Fullzi Tecnologia.
-
-Anteriormente, trabalhei como Senior Software Developer na Philips, atuando com soluções integradas ao TASY, sistema de gestão hospitalar que apoia processos clínicos, administrativos e operacionais em instituições de saúde. Ao longo da minha carreira, venho participando de todas as etapas do ciclo de vida do software, sempre buscando construir soluções seguras, escaláveis e bem estruturadas.
-
-Sou formado em Análise e Desenvolvimento de Sistemas pela FACEMA e atualmente sou pós-graduando em Inteligência Artificial pela Unicorp. Gosto de unir prática, estudo e pesquisa para continuar evoluindo como profissional e acompanhar as transformações da tecnologia.
-
-Acredito que a tecnologia tem um grande poder de transformação, e é isso que me motiva: aprender sempre, criar com propósito e contribuir com soluções que façam sentido de verdade.
-
-<p align="left"> 
-    <a href="https://github.com/Larissakich?tab=followers">
-        <img 
-            alt="Followers" 
-            title="Followers" 
-            src="https://custom-icon-badges.demolab.com/github/followers/WalnerAndeson?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Followers&logoColor=white"
-        />
-    </a>
-    <a href="https://github.com/Larissakich?tab=repositories&sort=stargazers">
-        <img 
-            alt="Stars" 
-            title="Stars" 
-            src="https://custom-icon-badges.demolab.com/github/stars/WalnerAndeson?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=Stars"
-        />
-    </a>
-    <a href="linkedin.com/in/wálner-anderson" target="_blank">
-        <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
-    </a> 
+<p align="center">
+  <strong>Desenvolvedor de Software Sênior</strong><br>
+  Sistemas empresariais • Arquitetura de software • APIs e integrações
 </p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/w%C3%A1lner-anderson/">
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Perfil_profissional-0A66C2?style=flat-square&logo=linkedin&logoColor=white">
+  </a>
+  <a href="https://github.com/walnerandeson?tab=repositories">
+    <img alt="Repositórios no GitHub" src="https://img.shields.io/badge/GitHub-Repositórios-24292F?style=flat-square&logo=github&logoColor=white">
+  </a>
+</p>
+
+## 👨‍💻 Sobre mim
+
+Sou desenvolvedor de software sênior, natural do Maranhão, com **mais de 10 anos de experiência em tecnologia**. Atuo na construção, evolução e integração de sistemas empresariais, do entendimento das regras de negócio à implementação e sustentação de soluções.
+
+Atualmente, trabalho na **Betha Sistemas**, com desenvolvimento e evolução de soluções para integração e prestação de contas da gestão pública. Também atuo em projetos da **Fullzi Tecnologia**, por meio da minha empresa, **W. tech — Construindo tecnologia com propósito**.
+
+Tenho experiência com **Java, PHP, Laravel, JavaScript, Angular, React, APIs, integrações e bancos de dados relacionais**, além de atuação em projetos dos setores de saúde, agronegócio, educação e gestão pública.
+
+## 🚀 Experiências e projetos em destaque
+
+### 🏢 ERP Fullzi | Arquitetura, modernização e módulos de negócio
+
+*Atuação em projeto da Fullzi Tecnologia por meio da W. tech.*
+
+- Participação na **arquitetura e construção do ERP web**, incluindo a migração de funcionalidades de um sistema legado desktop.
+- Desenvolvimento de novas funcionalidades e integrações entre sistemas.
+- Construção do **módulo Agro**, com recursos para georreferenciamento de máquinas em tempo real, gestão de talhões, infestações, produção e receituário.
+- Desenvolvimento do **módulo Fiscal**, com funcionalidades relacionadas a **NF-e, NFS-e, CT-e, MDF-e, NFCom (Nota Fiscal Fatura de Serviço de Comunicação Eletrônica) e malha fina**.
+
+### 🔗 TASY | Supply Chain e integrações
+
+*Experiência profissional anterior na Philips/Bionexo; não é um projeto contratado pela W. tech.*
+
+- Atuação sênior no ecossistema **TASY**, especialmente em processos de **Supply Chain, Suprimentos e Compras**.
+- Desenvolvimento e evolução de funcionalidades, APIs e integrações fiscais, incluindo NF-e e NFS-e.
+- Experiência técnica com **Java, Angular, Oracle, Apache Camel e Freemarker**.
+
+### 🏛️ Betha Sistemas | Integração de dados da gestão pública
+
+- Desenvolvimento e evolução do **projeto Esfinge**, voltado à integração e ao envio automatizado de informações de prestação de contas para órgãos fiscalizadores.
+- Atuação em desenvolvimento de sistemas e integrações com foco em qualidade e manutenção evolutiva.
+
+### 💼 Outras experiências
+
+- **Syslae Solutions:** aplicações com Laravel, integrações com APIs governamentais e Moodle; projetos nas áreas de trânsito e saúde.
+- **Inforgeneses:** sistemas para o setor educacional, APIs e Web Services, implantação e suporte.
+- **Dar'te Tecnologia:** cofundador, com atuação em desenvolvimento, liderança técnica e gestão de projetos.
+- **SITMA Labs:** desenvolvimento de software e participação em projetos com tecnologias web.
+
+## 🛠️ Tecnologias e competências
+
+| Área | Tecnologias e conhecimentos |
+| --- | --- |
+| **Back-end** | Java · PHP · Laravel |
+| **Front-end** | HTML · CSS · JavaScript · Angular · React |
+| **Bancos de dados** | PostgreSQL · MySQL · Oracle |
+| **Integrações** | APIs REST · Web Services · Apache Camel · Integrações fiscais |
+| **Ferramentas e práticas** | Git · Docker · Scrum · Kanban · SAFe |
+
+Além de escrever código, gosto de entender o **problema de negócio**, avaliar alternativas técnicas e construir soluções sustentáveis e fáceis de evoluir.
+
+## 🎓 Formação
+
+- **Análise e Desenvolvimento de Sistemas** — FACEMA (2016).
+- **Pós-graduação em Inteligência Artificial** — Unicorp (em andamento, 2026).
+
+## 🌱 W. tech
+
+Sou fundador da **W. tech**, iniciativa voltada ao desenvolvimento de sistemas sob medida, modernização de aplicações, integrações e automação de processos.
+
+> **Construindo tecnologia com propósito.**
+
+Minha atuação profissional e os projetos da W. tech são apresentados separadamente para respeitar a autoria, a confidencialidade e os vínculos de cada trabalho.
+
+## 🤝 Vamos conversar?
+
+Gosto de trocar experiências sobre **desenvolvimento de software, arquitetura, ERPs, integrações e soluções para problemas reais**.
+
+- 💼 [Conecte-se comigo no LinkedIn](https://www.linkedin.com/in/w%C3%A1lner-anderson/)
+- 💻 [Explore meus repositórios públicos](https://github.com/walnerandeson?tab=repositories)
 
 ---
 
-### 🤖 Linguagens e Tecnologias
-
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-plain-wordmark.svg" 
-/>
-<img 
-    align="left" 
-    alt="React"
-    title="React" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="PHP" 
-    title="PHP"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="PHP" 
-    title="PHP"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Laravel" 
-    title="Laravel"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
+<p align="center"><sub>Walner Anderson · Desenvolvedor de Software Sênior · W. tech</sub></p>
