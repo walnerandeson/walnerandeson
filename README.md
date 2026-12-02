@@ -16,8 +16,6 @@
 
 ## 👨‍💻 Sobre mim
 
-## 👨‍💻 Sobre mim
-
 Sou desenvolvedor de software sênior, natural do Maranhão, com **mais de 10 anos de experiência em tecnologia**. Atuo na construção, evolução e integração de sistemas empresariais, do entendimento das regras de negócio à implementação e sustentação de soluções.
 
 Atualmente, atuo em projetos da **Fullzi Tecnologia**, por meio da minha empresa, **W. tech — Construindo tecnologia com propósito**, com foco em arquitetura de software, modernização de sistemas, desenvolvimento de soluções ERP e integrações entre plataformas.
