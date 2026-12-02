@@ -16,9 +16,11 @@
 
 ## 👨‍💻 Sobre mim
 
+## 👨‍💻 Sobre mim
+
 Sou desenvolvedor de software sênior, natural do Maranhão, com **mais de 10 anos de experiência em tecnologia**. Atuo na construção, evolução e integração de sistemas empresariais, do entendimento das regras de negócio à implementação e sustentação de soluções.
 
-Atualmente, trabalho na **Betha Sistemas**, com desenvolvimento e evolução de soluções para integração e prestação de contas da gestão pública. Também atuo em projetos da **Fullzi Tecnologia**, por meio da minha empresa, **W. tech — Construindo tecnologia com propósito**.
+Atualmente, atuo em projetos da **Fullzi Tecnologia**, por meio da minha empresa, **W. tech — Construindo tecnologia com propósito**, com foco em arquitetura de software, modernização de sistemas, desenvolvimento de soluções ERP e integrações entre plataformas.
 
 Tenho experiência com **Java, PHP, Laravel, JavaScript, Angular, React, APIs, integrações e bancos de dados relacionais**, além de atuação em projetos dos setores de saúde, agronegócio, educação e gestão pública.
 
